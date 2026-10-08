@@ -1,0 +1,353 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Fraunces', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-hand: 'Kalam', cursive;
+  --font-devanagari: 'Rozha One', 'Yatra One', Georgia, serif;
+  --font-script: 'Dancing Script', 'Great Vibes', cursive;
+
+  --color-ivory: #F8F0DC;
+  --color-paper: #FFF8E8;
+  --color-ink: #17130F;
+  --color-vermilion: #C83A25;
+  --color-kumkum: #A91F32;
+  --color-marigold: #E5A72C;
+  --color-mehendi: #65752F;
+  --color-leaf: #315C42;
+  --color-indigo: #243A67;
+  --color-royal-blue: #3158A6;
+  --color-rani-pink: #C83E70;
+  --color-gulabi: #E58CA8;
+  --color-turmeric: #D89B21;
+  --color-terracotta: #A84A32;
+  --color-deep-brown: #40261B;
+  --color-brass: #B78A35;
+
+  /* Desi Artistic Palette Extensions */
+  --color-haldi: #F5B700;
+  --color-kesar: #FFAA00;
+  --color-alta-red: #D92534;
+  --color-peacock: #0E7490;
+  --color-sindoor: #C83A25;
+}
+
+:root {
+  --ivory: #F8F0DC;
+  --paper: #FFF8E8;
+  --ink: #17130F;
+
+  --vermilion: #C83A25;
+  --kumkum: #A91F32;
+  --marigold: #E5A72C;
+
+  --mehendi: #65752F;
+  --leaf: #315C42;
+
+  --indigo: #243A67;
+  --royal-blue: #3158A6;
+
+  --rani-pink: #C83E70;
+  --gulabi: #E54F88;
+
+  --turmeric: #D89B21;
+
+  --terracotta: #A84A32;
+  --deep-brown: #40261B;
+
+  --brass: #B78A35;
+
+  --haldi: #F5B700;
+  --kesar: #FFAA00;
+  --alta-red: #D92534;
+  --peacock: #0E7490;
+  --sindoor: #C83A25;
+}
+
+/* Editorial paper surface grain */
+.paper-grain {
+  background-color: #FFF8E8;
+  background-image: 
+    radial-gradient(rgba(23, 19, 15, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(183, 138, 53, 0.04) 1px, transparent 0);
+  background-size: 24px 24px, 16px 16px;
+  background-position: 0 0, 8px 8px;
+}
+
+.paper-grain-dark {
+  background-color: #17130F;
+  background-image: 
+    radial-gradient(rgba(229, 167, 44, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(248, 240, 220, 0.03) 1px, transparent 0);
+  background-size: 28px 28px, 14px 14px;
+}
+
+/* -------------------------------------------------------------
+   KALAANTARA 6 INDIAN COLOUR WORLDS & TEXTURES
+   ------------------------------------------------------------- */
+
+/* World 01: Ivory & Kumkum (Traditional Handmade Paper) */
+.world-ivory {
+  background-color: #FFF8E8;
+  background-image: 
+    radial-gradient(rgba(23, 19, 15, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(183, 138, 53, 0.04) 1px, transparent 0);
+  background-size: 24px 24px, 16px 16px;
+  background-position: 0 0, 8px 8px;
+  color: #17130F;
+}
+
+/* World 02: Rani Pink & Gulab (Celebration & Royal Textile) */
+.world-rani {
+  background-color: #FCEDF3;
+  background-image: 
+    radial-gradient(rgba(229, 79, 136, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(200, 58, 37, 0.04) 1.2px, transparent 0);
+  background-size: 28px 28px, 14px 14px;
+  background-position: 0 0, 7px 7px;
+  color: #260E18;
+}
+
+/* World 03: Haldi & Saffron (Warm Sunlight & Sacred Pigment) */
+.world-haldi {
+  background-color: #FEF7DD;
+  background-image: 
+    radial-gradient(rgba(216, 155, 33, 0.07) 1px, transparent 0),
+    radial-gradient(rgba(232, 96, 28, 0.04) 1.2px, transparent 0);
+  background-size: 26px 26px, 13px 13px;
+  background-position: 0 0, 6px 6px;
+  color: #1F190A;
+}
+
+/* World 04: Mehendi & Botanical (Living Foliage & Herbal Dye) */
+.world-mehendi {
+  background-color: #F0F5E9;
+  background-image: 
+    radial-gradient(rgba(101, 117, 47, 0.07) 1px, transparent 0),
+    radial-gradient(rgba(49, 92, 66, 0.04) 1.2px, transparent 0);
+  background-size: 24px 24px, 12px 12px;
+  background-position: 0 0, 6px 6px;
+  color: #131E0F;
+}
+
+/* World 05: Royal Indigo & Neel (Archival Night Gallery & Block Prints) */
+.world-indigo {
+  background-color: #141C30;
+  background-image: 
+    radial-gradient(rgba(245, 183, 0, 0.06) 1.2px, transparent 0),
+    radial-gradient(rgba(255, 248, 232, 0.03) 1px, transparent 0);
+  background-size: 32px 32px, 16px 16px;
+  background-position: 0 0, 8px 8px;
+  color: #FFF8E8;
+}
+
+/* World 06: Terracotta & Kiln Clay (Earthen Hearth & Marigold Fire) */
+.world-terracotta {
+  background-color: #F8ECE6;
+  background-image: 
+    radial-gradient(rgba(168, 74, 50, 0.07) 1px, transparent 0),
+    radial-gradient(rgba(232, 96, 28, 0.04) 1.2px, transparent 0);
+  background-size: 26px 26px, 13px 13px;
+  background-position: 0 0, 6px 6px;
+  color: #27140D;
+}
+
+
+/* Indian arch clip path */
+.clip-arch {
+  clip-path: ellipse(50% 50% at 50% 50%);
+}
+
+.clip-jharokha {
+  clip-path: polygon(
+    0% 20%, 
+    15% 10%, 
+    35% 4%, 
+    50% 0%, 
+    65% 4%, 
+    85% 10%, 
+    100% 20%, 
+    100% 100%, 
+    0% 100%
+  );
+}
+
+/* Postage stamp perforated edges */
+.stamp-border {
+  border: 1px dashed #B78A35;
+  outline: 6px solid #FFF8E8;
+  outline-offset: -3px;
+}
+
+/* Text balance and anti-orphan */
+.balance-text {
+  text-wrap: balance;
+}
+
+/* Tactile shadows */
+.shadow-editorial {
+  box-shadow: 4px 6px 0px 0px rgba(23, 19, 15, 0.9);
+}
+
+.shadow-editorial-sm {
+  box-shadow: 2px 3px 0px 0px rgba(23, 19, 15, 0.85);
+}
+
+.shadow-editorial-brass {
+  box-shadow: 4px 5px 0px 0px #B78A35;
+}
+
+.shadow-editorial-vermilion {
+  box-shadow: 4px 5px 0px 0px #C83A25;
+}
+
+/* Subtle handwritten annotation tilt */
+.handwritten-tilt-1 {
+  transform: rotate(-2.5deg);
+}
+.handwritten-tilt-2 {
+  transform: rotate(2deg);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F0DC;
+}
+::-webkit-scrollbar-thumb {
+  background: #B78A35;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C83A25;
+}
+
+/* Chatpata Handcrafted Art-Studio Accents */
+.brush-stroke-haldi {
+  background-image: linear-gradient(105deg, rgba(245, 183, 0, 0.22) 0%, rgba(255, 170, 0, 0.28) 50%, rgba(245, 183, 0, 0.15) 100%);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.brush-stroke-gulabi {
+  background-image: linear-gradient(102deg, rgba(229, 79, 136, 0.22) 0%, rgba(200, 58, 37, 0.18) 100%);
+  border-radius: 125px 25px 190px 20px / 20px 180px 25px 130px;
+}
+
+.brush-stroke-peacock {
+  background-image: linear-gradient(98deg, rgba(14, 116, 144, 0.2) 0%, rgba(36, 58, 103, 0.22) 100%);
+  border-radius: 180px 18px 240px 14px / 16px 210px 18px 190px;
+}
+
+.brush-stroke-mehendi {
+  background-image: linear-gradient(100deg, rgba(101, 117, 47, 0.22) 0%, rgba(49, 92, 66, 0.2) 100%);
+  border-radius: 210px 20px 170px 18px / 18px 190px 22px 210px;
+}
+
+/* Tactile handcrafted hover movement ("something handmade just moved") */
+.chatpata-hover {
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.24s ease;
+}
+.chatpata-hover:hover {
+  transform: translate(-2px, -3px) rotate(-0.5deg);
+}
+
+.chatpata-hover-subtle {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.chatpata-hover-subtle:hover {
+  transform: translate(-1px, -2px) rotate(0.5deg);
+}
+
+/* Imperfect deckle edge paper tear */
+.deckle-edge {
+  clip-path: polygon(
+    0% 0.5%, 2% 0%, 5% 0.8%, 9% 0.2%, 14% 0.9%, 18% 0.1%, 23% 0.7%, 28% 0.3%, 33% 0.8%, 38% 0.2%, 
+    43% 0.9%, 48% 0.1%, 53% 0.7%, 58% 0.3%, 63% 0.8%, 68% 0.2%, 73% 0.9%, 78% 0.1%, 83% 0.7%, 88% 0.3%, 
+    93% 0.8%, 97% 0.2%, 100% 0.5%,
+    100% 99.5%, 98% 100%, 95% 99.2%, 91% 99.8%, 86% 99.1%, 82% 99.9%, 77% 99.3%, 72% 99.7%, 67% 99.2%, 
+    62% 99.8%, 57% 99.1%, 52% 99.9%, 47% 99.3%, 42% 99.7%, 37% 99.2%, 32% 99.8%, 27% 99.1%, 22% 99.9%, 
+    17% 99.3%, 12% 99.7%, 7% 99.2%, 3% 99.8%, 0% 99.5%
+  );
+}
+
+/* Hand-painted border outline */
+.hand-painted-border {
+  border: 1.5px solid transparent;
+  background-image: 
+    linear-gradient(#FFF8E8, #FFF8E8),
+    linear-gradient(135deg, #B78A35, #E5A72C 30%, #C83A25 70%, #B78A35);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+/* Washi tape strip */
+.washi-tape-yellow {
+  background-color: rgba(245, 183, 0, 0.45);
+  box-shadow: 0 1px 2px rgba(23, 19, 15, 0.08);
+}
+.washi-tape-pink {
+  background-color: rgba(229, 79, 136, 0.4);
+  box-shadow: 0 1px 2px rgba(23, 19, 15, 0.08);
+}
+
+/* -------------------------------------------------------------
+   ART INSTALLATION SPATIAL DEPTH & MOTION
+   ------------------------------------------------------------- */
+
+@keyframes sway-gentle {
+  0% {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+  100% {
+    transform: rotate(-2.2deg);
+  }
+}
+
+@keyframes sway-subtle {
+  0% {
+    transform: rotate(1.6deg);
+  }
+  50% {
+    transform: rotate(-1.4deg);
+  }
+  100% {
+    transform: rotate(1.6deg);
+  }
+}
+
+.animate-sway-gentle {
+  animation: sway-gentle 7s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-sway-subtle {
+  animation: sway-subtle 8.5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.pause-animation:hover {
+  animation-play-state: paused;
+}
+
+/* Physical realistic object elevation shadows */
+.shadow-installation {
+  box-shadow: 
+    0 4px 6px -1px rgba(23, 19, 15, 0.08),
+    0 10px 18px -3px rgba(23, 19, 15, 0.12),
+    0 1px 2px 0 rgba(23, 19, 15, 0.06);
+}
+
+.shadow-installation-deep {
+  box-shadow: 
+    0 10px 25px -4px rgba(23, 19, 15, 0.16),
+    0 18px 36px -6px rgba(23, 19, 15, 0.14),
+    0 2px 4px 0 rgba(23, 19, 15, 0.08);
+}
+
+

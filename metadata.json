@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Kalaantara — Contemporary Indian Art \u0026 Celebrations Atelier",
+  "description": "Where celebrations become art. A contemporary Indian art house and luxury celebration atelier combining Desi Maximalism, heirloom craftsmanship, and avant-garde editorial scenography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
